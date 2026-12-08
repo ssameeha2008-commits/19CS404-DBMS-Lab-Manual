@@ -9,7 +9,6 @@ To study and implement DDL commands and different types of constraints.
 Used to create a new relation (table).
 
 **Syntax:**
-
 ```sql
 CREATE TABLE (
   field_1 data_type(size),
@@ -105,10 +104,10 @@ CREATE TABLE Table_Name (
 ```
 
 **Question 1**
+---
 
-<img width="1289" height="292" alt="image" src="https://github.com/user-attachments/assets/4cb2ec0b-3017-45fa-9864-e90f96651117" />
 
-```sql
+```
 CREATE TABLE Bonuses(
 BonusID INT PRIMARY KEY,
 EmployeeID INT,
@@ -120,36 +119,28 @@ Reason TEXT NOT NULL
 
 **Output:**
 
-<img width="920" height="199" alt="image" src="https://github.com/user-attachments/assets/6c165d3c-6463-4947-a7cb-c3fe450091f3" />
+<img width="1457" height="321" alt="image" src="https://github.com/user-attachments/assets/b0e201b8-8f87-44d9-8c5d-aa21114f53fc" />
 
 
 **Question 2**
+---
+<img width="920" height="199" alt="image" src="https://github.com/user-attachments/assets/ab26c8e1-d061-4924-9af1-044e9d382e65" />
 
-
-<img width="920" height="199" alt="438734499-560ebfe7-6a54-41b1-a177-84d9a5353047" src="https://github.com/user-attachments/assets/60660e3b-2f8d-4bc7-8849-93769173dc77" />
-
-
-
-
-```sql
+```
 INSERT INTO Products(ProductID,Name,Category,Price,Stock)
 VALUES(101,'Laptop','Electronics',1500,50);
 ```
 
 **Output:**
-
-<img width="1243" height="174" alt="image" src="https://github.com/user-attachments/assets/e43a5545-5c91-489d-a93b-9c630213e392" />
-
+<img width="1462" height="213" alt="image" src="https://github.com/user-attachments/assets/c1b6deaa-f28a-43c5-a6c9-9d781bb023ea" />
 
 
 **Question 3**
+---
+<img width="850" height="355" alt="image" src="https://github.com/user-attachments/assets/32d76caf-df1d-40d8-b418-a6fb248840e8" />
 
 
-<img width="850" height="355" alt="image" src="https://github.com/user-attachments/assets/b42ee6d3-67d0-4233-ae7d-9dd1efc928b3" />
-
-
-
-```sql
+```
 CREATE TABLE item(
 item_id TEXT PRIMARY KEY,
 item_desc TEXT NOT NULL,
@@ -162,20 +153,15 @@ ON DELETE CASCADE
 ```
 
 **Output:**
-
-
-<img width="1152" height="250" alt="image" src="https://github.com/user-attachments/assets/37c27297-15bf-452d-9824-95771033c6e0" />
-
-
+<img width="1256" height="260" alt="image" src="https://github.com/user-attachments/assets/0bc18c9f-bee0-477d-9359-94ca7ba5cb41" />
 
 
 **Question 4**
+---
+<img width="1152" height="250" alt="image" src="https://github.com/user-attachments/assets/7a6af73f-6515-4ee2-93a2-2d1e25dc89ff" />
 
-<img width="1256" height="260" alt="image" src="https://github.com/user-attachments/assets/8e56d377-7627-4b3f-837f-0541c86bae04" />
 
-
-
-```sql
+```
 CREATE TABLE ProjectAssignments(
 AssignmentID INT PRIMARY KEY,
 EmployeeID INT,
@@ -187,35 +173,28 @@ FOREIGN KEY (ProjectID) REFERENCES Projects(ProjectID)
 ```
 
 **Output:**
-
-<img width="1246" height="211" alt="image" src="https://github.com/user-attachments/assets/acfc34c1-ec21-46d3-a125-fc7bcd82a42d" />
-
-
+<img width="1246" height="211" alt="image" src="https://github.com/user-attachments/assets/7aa597df-4b14-48e4-9998-5d721a7b181f" />
 
 **Question 5**
+---
+<img width="796" height="266" alt="image" src="https://github.com/user-attachments/assets/7ca626bc-a263-4239-9001-1483a8f3b971" />
 
-<img width="796" height="266" alt="image" src="https://github.com/user-attachments/assets/909deb95-7445-4a2e-a02d-dabe6a070fbb" />
 
-
-
-```sql
+```
 INSERT INTO Books(ISBN,Title,Author,Publisher,YearPublished)
 SELECT  ISBN, Title, Author, Publisher, YearPublished
 FROM  Out_of_print_books;
 ```
 
 **Output:**
-
-<img width="1238" height="220" alt="image" src="https://github.com/user-attachments/assets/65dd490b-d884-4c0b-8861-d799fa77e859" />
+<img width="1238" height="220" alt="image" src="https://github.com/user-attachments/assets/da081fa6-4369-421f-9807-644b4e77eef2" />
 
 
 **Question 6**
+---
+<img width="754" height="313" alt="image" src="https://github.com/user-attachments/assets/dad631c5-2c22-4a46-a316-364cb4883062" />
 
-<img width="754" height="313" alt="image" src="https://github.com/user-attachments/assets/eb760487-5d85-4175-9c22-52a2b9c2b970" />
-
-
-
-```sql
+```
 CREATE TABLE Events(
 EventID INTEGER,
 EventName TEXT,
@@ -224,15 +203,14 @@ EventDate DATE
 ```
 
 **Output:**
+<img width="1245" height="294" alt="image" src="https://github.com/user-attachments/assets/ac9a47b6-84c1-4cb0-aece-b7ea228c6ce9" />
 
-<img width="1245" height="294" alt="image" src="https://github.com/user-attachments/assets/a534daf1-9fe3-40b0-82f6-09e040444546" />
 
 **Question 7**
+---
+<img width="1257" height="396" alt="image" src="https://github.com/user-attachments/assets/bbb86511-1b9f-4939-8548-e30d0cb3c3b3" />
 
-<img width="1257" height="396" alt="image" src="https://github.com/user-attachments/assets/3162b6db-ad5e-4546-8d10-45ab8f6cd7ae" />
-
-
-```sql
+```
 INSERT INTO Products(ProductID,Name,Category,Price,Stock)
 VALUES(106,'Fitness Tracker','Wearables',NULL,NULL);
 INSERT INTO Products(ProductID,Name,Category,Price,Stock)
@@ -242,16 +220,15 @@ VALUES(108,'Wireless Earbuds','Accessories',NULL,100);
 ```
 
 **Output:**
-
-<img width="1244" height="201" alt="image" src="https://github.com/user-attachments/assets/6339f9d3-4dee-4876-ae0f-fbd71c56b7d5" />
+<img width="1244" height="201" alt="image" src="https://github.com/user-attachments/assets/baaa78a3-6a28-421b-8251-a15901dc014c" />
 
 
 **Question 8**
+---
+<img width="846" height="467" alt="image" src="https://github.com/user-attachments/assets/e35515e5-259b-4c68-b9f7-da8c5bdc2f76" />
 
-<img width="846" height="467" alt="image" src="https://github.com/user-attachments/assets/262dbce8-8369-4b22-8650-efa6c7c5841b" />
 
-
-```sql
+```
 ALTER TABLE Companies ADD COLUMN designation varchar(50);
 ALTER TABLE Companies ADD COLUMN net_salary number;
 ALTER TABLE Companies ADD COLUMN dob date;
@@ -259,15 +236,15 @@ ALTER TABLE Companies ADD COLUMN dob date;
 
 **Output:**
 
-<img width="1247" height="321" alt="image" src="https://github.com/user-attachments/assets/c8a3a674-d1ba-4df5-97f6-18af6af1af0c" />
+<img width="1247" height="321" alt="image" src="https://github.com/user-attachments/assets/19267a9f-9794-410b-ba4a-ce83018e6b8d" />
 
 
 **Question 9**
+---
+<img width="1258" height="197" alt="image" src="https://github.com/user-attachments/assets/850ca713-5c0c-4030-be38-5f3bc6e33044" />
 
-<img width="1258" height="197" alt="image" src="https://github.com/user-attachments/assets/aa597f98-5662-4006-9787-c6da53fd95f0" />
 
-
-```sql
+```
 CREATE TABLE jobs(
 job_id INT,
 job_title TEXT DEFAULT '',
@@ -277,22 +254,23 @@ max_salary INT DEFAULT NULL);
 
 **Output:**
 
-<img width="1249" height="252" alt="image" src="https://github.com/user-attachments/assets/3c3b4dec-187d-48db-8546-44f3488d2157" />
+<img width="1249" height="252" alt="image" src="https://github.com/user-attachments/assets/8f286c9b-b4e7-4e57-92d3-84311762dc3f" />
+
 
 **Question 10**
+---
+<img width="1210" height="182" alt="image" src="https://github.com/user-attachments/assets/577afeaa-9dba-4a71-b970-6e973f6a840a" />
 
-<img width="1210" height="182" alt="image" src="https://github.com/user-attachments/assets/f1e9e81e-a5d9-4d8c-a13e-05c4d75a4bc4" />
 
-
-```sql
+```
 ALTER TABLE Student_details ADD COLUMN Email VARCHAR(50);
 ALTER TABLE Student_details ADD COLUMN MARKS INT DEFAULT 0;
 ```
 
 **Output:**
 
-<img width="1246" height="183" alt="image" src="https://github.com/user-attachments/assets/c86442d0-6dc7-4514-98cd-0bd7c6ccb726" />
 
+<img width="1246" height="183" alt="image" src="https://github.com/user-attachments/assets/f6a6db64-4e1b-469e-a595-b65ee8be29a7" />
 
 
 ## RESULT
